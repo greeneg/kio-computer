@@ -34,3 +34,5 @@
 # do not check in build directory
 build
 
+# VS Code stuff
+.vscode/

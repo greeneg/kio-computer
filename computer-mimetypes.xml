@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="inode/directory-network-share">
+    <comment>Network Share</comment>
+    <sub-class-of type="inode/directory"/>
+    <generic-icon name="folder-network"/>
+  </mime-type>
+</mime-info>
