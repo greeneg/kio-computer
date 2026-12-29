@@ -64,4 +64,4 @@ QT_PLUGIN_PATH="$(pwd)/build/bin:$QT_PLUGIN_PATH" dolphin computer:/
 
 ## License
 
-This project is licensed under the GNU Lesser General Public License v2.1 — see [LICENSE](LICENSE) for details.
+This project is licensed under the GNU Lesser General Public License v2.1 - see [LICENSE](LICENSE) for details.
