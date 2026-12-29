@@ -1,4 +1,4 @@
-# kio-computer
+# kio-computer - A KIO Worker Representing a Computer's Storage and Other System Places
 
 A KDE Frameworks 6 [KIO](https://develop.kde.org/docs/features/kio/introduction/) worker that presents a
 "My Computer"-style overview of the local machine in Dolphin (or any KIO-aware application), reachable at the
