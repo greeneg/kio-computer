@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(kio-computer)
-set(PROJECT_VERSION "1.0")
+set(PROJECT_VERSION "1.0.0")
 set(PROJECT_VERSION_MAJOR 1)
 
 set(QT_MIN_VERSION "6.6.0")
